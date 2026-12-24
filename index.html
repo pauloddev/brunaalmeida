@@ -1,0 +1,168 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Bruna Almeida · Corretora de Imóveis em João Pessoa</title>
+<meta name="claude:search" content="Linkpage de uma corretora de imóveis, com contatos, carrossel de vídeos, galeria de clientes, formulário de simulação e horários. Visual claro em bege e dourado.">
+<meta name="description" content="Realize o sonho de ter seu imóvel com zero de entrada. CRECI 13038-F. João Pessoa-PB.">
+<meta name="theme-color" content="#faf6ee">
+<meta property="og:title" content="Bruna Almeida · Corretora de Imóveis"><meta property="og:description" content="Seu imóvel com zero de entrada. Faça sua simulação.">
+<meta property="og:image" content="https://brunaalmeida.vercel.app/img/og.jpg"><meta property="og:type" content="website"><meta property="og:url" content="https://brunaalmeida.vercel.app/"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{font-family:Script;src:url(fonts/script.woff2);font-display:swap}
+@font-face{font-family:Cor;src:url(fonts/serif.woff2);font-weight:600;font-display:swap}
+@font-face{font-family:Sans;src:url(fonts/sans.woff2);font-weight:400;font-display:swap}
+@font-face{font-family:Sans;src:url(fonts/bold.woff2);font-weight:700;font-display:swap}
+:root{--bg:#faf6ee;--paper:#fffdf8;--ink:#2b2722;--soft:#635b50;--gold:#b08d45;--deep:#7c5b16;--line:#e4d6b4;--grad:linear-gradient(110deg,#7c5b16 30%,#c9a54e 45%,#e6cc80 50%,#c9a54e 55%,#7c5b16 70%)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font:400 15px/1.65 Sans,system-ui,sans-serif;color:var(--ink);background:var(--bg);overflow-x:hidden;-webkit-tap-highlight-color:transparent}
+a{color:inherit;text-decoration:none}
+.ic{width:1.3em;height:1.3em;flex:none;fill:currentColor}
+.wrap{width:min(100% - 36px,960px);margin:auto}
+section{padding:40px 0}
+:focus-visible{outline:2px solid var(--deep);outline-offset:3px}
+.hero{display:flex;flex-direction:column;align-items:center;text-align:center;padding:max(28px,env(safe-area-inset-top)) 18px 24px;position:relative;isolation:isolate}
+.hero:before{content:"";position:absolute;inset:14px;border:1px solid var(--line);border-radius:22px;z-index:-1;max-width:620px;margin:auto}
+.name{font:400 clamp(3.2rem,15vw,5.6rem)/1.02 Script,cursive;color:var(--deep);margin-top:28px;padding:0 8px}
+.role,.kick{font-weight:700;font-size:.68rem;letter-spacing:.3em;text-transform:uppercase;color:var(--deep)}
+.arch{width:min(75.6vw,378px,47.6svh);aspect-ratio:4/5;margin:18px 0;border-radius:14px;padding:7px;border:1px solid var(--gold);background:var(--paper);box-shadow:0 30px 60px -30px #5a431566}
+.arch img{width:100%;height:100%;object-fit:cover;border-radius:8px;display:block}
+h1,h2,h3{font-family:Cor,Georgia,serif;font-weight:600;line-height:1.12;text-wrap:balance}
+h1{font-size:clamp(2rem,8vw,3rem);max-width:15em;letter-spacing:-.01em}
+h1 strong{display:block;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:600}
+.meta{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:10px 0 18px;color:var(--soft);font-size:.82rem}
+.meta span{display:flex;align-items:center;gap:5px}
+.cta{display:grid;gap:10px;width:min(100% - 28px,320px)}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:54px;border-radius:99px;border:1px solid var(--gold);font:700 .88rem Sans,sans-serif;cursor:pointer;color:var(--ink);background:var(--paper);transition:transform .1s ease-out;width:100%}
+.btn.gold{background:var(--grad);color:#fffaf0;border-color:transparent;box-shadow:0 14px 28px -14px #7c5b16}
+.btn:active,.card.link:active,.nav:active,.foto:active{transform:scale(.97)}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:18px;box-shadow:0 18px 40px -32px #5a4315aa}
+.links{display:grid;gap:12px;padding:0 0 28px}
+.link{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:14px;padding:16px 18px;min-width:0;transition:transform .1s ease-out,border-color .2s}
+.link>.ic:first-child{width:30px;height:30px;color:var(--deep)}
+.link span{display:grid;min-width:0}.link small{color:var(--soft);overflow-wrap:anywhere}
+.head{text-align:center;margin-bottom:22px}
+.head h2{font-size:clamp(2rem,7vw,2.8rem);margin-top:8px}
+.head p{color:var(--soft);max-width:30em;margin:14px auto 0;text-wrap:balance}
+.rule{display:block;width:9px;height:9px;border:1px solid var(--gold);transform:rotate(45deg);margin:16px auto 0;box-shadow:-34px 34px 0 -4px var(--gold),34px -34px 0 -4px var(--gold)}
+.tour{overflow:hidden}
+.stage{position:relative;--w:min(66vw,320px);height:calc(var(--w)*4/3 + 20px);touch-action:pan-y;user-select:none;cursor:grab}
+.slide{position:absolute;left:50%;top:0;width:var(--w);aspect-ratio:3/4;margin-left:calc(var(--w)/-2);border-radius:16px;overflow:hidden;background:#e9dfc9;border:5px solid var(--paper);outline:1px solid var(--gold);box-shadow:0 30px 50px -30px #3d2d0cb0;will-change:transform,filter}
+.slide video{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
+.ctrl{display:flex;justify-content:center;align-items:center;gap:22px;margin-top:8px}
+.nav{width:52px;height:52px;border-radius:50%;border:1px solid var(--gold);background:var(--paper);color:var(--deep);display:grid;place-items:center;cursor:pointer;transition:transform .1s ease-out}
+.count{font:600 1.3rem Cor,serif;min-width:5ch;text-align:center}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(6px,1.6vw,16px)}
+.foto{border:1px solid var(--line);background:var(--paper);padding:4px;border-radius:12px;cursor:zoom-in;transition:transform .1s ease-out}
+.foto img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:8px}
+dialog{border:0;background:transparent;margin:auto;max-width:min(92vw,520px);max-height:92dvh;text-align:center;overflow:visible}
+dialog::backdrop{background:#1d1912d9;backdrop-filter:blur(8px)}
+dialog img{display:block;max-width:100%;max-height:calc(92dvh - 70px);border-radius:16px;margin:auto}
+dialog .nav{margin:14px auto 0}
+.three{list-style:none;display:grid;gap:14px}
+.three li{padding:30px 22px;text-align:center}
+.three .ic{width:40px;height:40px;color:var(--deep)}
+.three em{display:block;font:400 2.2rem Script,cursive;color:var(--deep)}
+.three h3{font-size:1.5rem;margin-bottom:6px}.three p{color:var(--soft)}
+.faq{display:grid;gap:12px;max-width:640px;margin:auto}
+summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:20px;font-weight:700;cursor:pointer}
+summary::-webkit-details-marker{display:none}
+summary .ic{color:var(--deep);transition:transform .25s}
+details[open] summary .ic{transform:rotate(45deg)}
+details p{padding:0 20px 20px;color:var(--soft)}
+form{display:grid;gap:16px;padding:24px 20px;max-width:640px;margin:auto;border-radius:18px;padding-top:28px}form>.ic{width:42px;height:42px;color:var(--deep);justify-self:center;grid-column:1/-1}
+label{display:grid;gap:6px;min-width:0}label span{font-weight:700;font-size:.78rem}
+input,select{width:100%;height:50px;border:1px solid var(--line);border-radius:12px;background:var(--bg);padding:0 14px;font:400 16px Sans,sans-serif;color:var(--ink);appearance:none}
+.note{font-size:.74rem;color:var(--soft);text-align:center}
+.hours{max-width:420px;margin:auto;padding:26px 24px;text-align:center}
+.hours>.ic{width:36px;height:36px;color:var(--deep)}
+.hours b{display:block;margin:6px 0 14px}
+.hours ul{list-style:none}.hours li{display:flex;justify-content:space-between;padding:11px 0;border-top:1px solid var(--line)}
+footer{text-align:center;padding:30px 18px max(34px,env(safe-area-inset-bottom));border-top:1px solid var(--line)}
+footer .sig{font:400 2.8rem Script,cursive;color:var(--deep)}
+footer p{font-size:.8rem;color:var(--soft)}
+footer .by{margin-top:18px}.by a{font-weight:700;color:#b34a00;display:inline-block;padding:12px}
+@media(min-width:760px){.links{grid-template-columns:repeat(3,1fr)}.link{grid-template-columns:auto 1fr;gap:12px;padding:16px 14px}.link>.ic:last-child{display:none}.link small{font-size:.74rem}
+.three{grid-template-columns:repeat(3,1fr)}form{grid-template-columns:1fr 1fr;padding:32px 40px 36px}form .btn,form .note{grid-column:1/-1}}
+@media(hover:hover){.link:hover{border-color:var(--gold)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.rv{opacity:0}
+.rv.in{animation:rise .9s cubic-bezier(.2,.7,.2,1) var(--d,0s) both}
+.rv.in.media{animation-name:media;animation-duration:1.1s}
+@keyframes rise{from{opacity:0;translate:0 26px;filter:blur(6px)}to{opacity:1;translate:0 0;filter:none}}
+@keyframes media{from{opacity:0;translate:0 34px;scale:.93}to{opacity:1;translate:0 0;scale:1}}
+details[open] p,dialog[open]{animation:rise .45s cubic-bezier(.2,.7,.2,1) both}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.rv.in,.rv.in.media,details[open] p,dialog[open]{animation:fade .3s both}}
+.btn.gold,h1 strong{background-size:250% 100%;animation:glint 6s ease-in-out infinite}
+.btn.gold.rv.in{animation:rise .9s var(--d,0s) both}
+.btn.gold{text-shadow:0 1px 3px #3d2c05cc}
+.shine{background:linear-gradient(110deg,#d5b668 0%,#e4ca84 30%,#fbefc4 50%,#e4ca84 70%,#d5b668 100%);background-size:250% 100%;animation:glint 9s ease-in-out infinite;border-block:1px solid #b08d45}
+.shine .kick,.shine .head p{color:#3d2e0c}.shine .rule{border-color:#6d5012;box-shadow:-34px 34px 0 -4px #6d5012,34px -34px 0 -4px #6d5012}
+@keyframes glint{0%{background-position:100% 0}60%,100%{background-position:0 0}}
+@media(prefers-reduced-motion:reduce){.shine,.btn.gold,h1 strong{animation:none;background-position:50% 0}}
+</style></head><body>
+<main>
+<div class="hero">
+<p class="name">Bruna Almeida</p>
+<p class="role">Corretora de Imóveis</p>
+<div class="arch"><img src="img/bruna.jpg" alt="Bruna Almeida, corretora de imóveis" width="1000" height="1250" fetchpriority="high"></div>
+<h1>Seu imóvel com <strong>zero de entrada</strong></h1>
+<div class="meta"><span>CRECI 13038-F</span><span>✦</span><span><svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M128,64a40,40,0,1,0,40,40A40,40,0,0,0,128,64Zm0,64a24,24,0,1,1,24-24A24,24,0,0,1,128,128Zm0-112a88.1,88.1,0,0,0-88,88c0,31.4,14.51,64.68,42,96.25a254.19,254.19,0,0,0,41.45,38.3,8,8,0,0,0,9.18,0A254.19,254.19,0,0,0,174,200.25c27.45-31.57,42-64.85,42-96.25A88.1,88.1,0,0,0,128,16Zm0,206c-16.53-13-72-60.75-72-118a72,72,0,0,1,144,0C200,161.23,144.53,209,128,222Z"/></svg> João Pessoa-PB</span></div>
+<div class="cta"><a class="btn gold" href="#simular">Fazer minha simulação <svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M205.66,149.66l-72,72a8,8,0,0,1-11.32,0l-72-72a8,8,0,0,1,11.32-11.32L120,196.69V40a8,8,0,0,1,16,0V196.69l58.34-58.35a8,8,0,0,1,11.32,11.32Z"/></svg></a><a class="btn" href="https://wa.me/5583986757273?text=Ol%C3%A1%2C%20Bruna%2C%20vim%20pela%20sua%20linkpage%20e%20gostaria%20de%20tratar%20sobre%20um%20im%C3%B3vel." target="_blank" rel="noopener"><svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M187.58,144.84l-32-16a8,8,0,0,0-8,.5l-14.69,9.8a40.55,40.55,0,0,1-16-16l9.8-14.69a8,8,0,0,0,.5-8l-16-32A8,8,0,0,0,104,64a40,40,0,0,0-40,40,88.1,88.1,0,0,0,88,88,40,40,0,0,0,40-40A8,8,0,0,0,187.58,144.84ZM152,176a72.08,72.08,0,0,1-72-72A24,24,0,0,1,99.29,80.46l11.48,23L101,118a8,8,0,0,0-.73,7.51,56.47,56.47,0,0,0,30.15,30.15A8,8,0,0,0,138,155l14.61-9.74,23,11.48A24,24,0,0,1,152,176ZM128,24A104,104,0,0,0,36.18,176.88L24.83,210.93a16,16,0,0,0,20.24,20.24l34.05-11.35A104,104,0,1,0,128,24Zm0,192a87.87,87.87,0,0,1-44.06-11.81,8,8,0,0,0-6.54-.67L40,216,52.47,178.6a8,8,0,0,0-.66-6.54A88,88,0,1,1,128,216Z"/></svg> Falar com a Bruna</a></div>
+</div>
+<nav class="wrap links" aria-label="Contatos"><a class="card link" href="https://wa.me/5583986757273?text=Ol%C3%A1%2C%20Bruna%2C%20vim%20pela%20sua%20linkpage%20e%20gostaria%20de%20tratar%20sobre%20um%20im%C3%B3vel." target="_blank" rel="noopener"><svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M186.68,146.63l-32-16a6,6,0,0,0-6,.38L133,141.46A42.49,42.49,0,0,1,114.54,123L125,107.33a6,6,0,0,0,.38-6l-16-32A6,6,0,0,0,104,66a38,38,0,0,0-38,38,86.1,86.1,0,0,0,86,86,38,38,0,0,0,38-38A6,6,0,0,0,186.68,146.63ZM152,178a74.09,74.09,0,0,1-74-74,26,26,0,0,1,22.42-25.75l12.66,25.32-10.39,15.58a6,6,0,0,0-.54,5.63,54.43,54.43,0,0,0,29.07,29.07,6,6,0,0,0,5.63-.54l15.58-10.39,25.32,12.66A26,26,0,0,1,152,178ZM128,26A102,102,0,0,0,38.35,176.69L26.73,211.56a14,14,0,0,0,17.71,17.71l34.87-11.62A102,102,0,1,0,128,26Zm0,192a90,90,0,0,1-45.06-12.08,6.09,6.09,0,0,0-3-.81,6.2,6.2,0,0,0-1.9.31L40.65,217.88a2,2,0,0,1-2.53-2.53L50.58,178a6,6,0,0,0-.5-4.91A90,90,0,1,1,128,218Z"/></svg><span><b>WhatsApp</b><small>(83) 98675-7273</small></span><svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></svg></a><a class="card link" href="https://www.instagram.com/corretora_brunalmeida/" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M128,82a46,46,0,1,0,46,46A46.06,46.06,0,0,0,128,82Zm0,80a34,34,0,1,1,34-34A34,34,0,0,1,128,162ZM176,26H80A54.06,54.06,0,0,0,26,80v96a54.06,54.06,0,0,0,54,54h96a54.06,54.06,0,0,0,54-54V80A54.06,54.06,0,0,0,176,26Zm42,150a42,42,0,0,1-42,42H80a42,42,0,0,1-42-42V80A42,42,0,0,1,80,38h96a42,42,0,0,1,42,42ZM190,76a10,10,0,1,1-10-10A10,10,0,0,1,190,76Z"/></svg><span><b>Instagram</b><small>@corretora_brunalmeida</small></span><svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></svg></a><a class="card link" href="mailto:brunathayany2@gmail.com" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M224,50H32a6,6,0,0,0-6,6V192a14,14,0,0,0,14,14H216a14,14,0,0,0,14-14V56A6,6,0,0,0,224,50ZM208.58,62,128,135.86,47.42,62ZM216,194H40a2,2,0,0,1-2-2V69.64l86,78.78a6,6,0,0,0,8.1,0L218,69.64V192A2,2,0,0,1,216,194Z"/></svg><span><b>E-mail</b><small>brunathayany2@gmail.com</small></span><svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></svg></a></nav>
+<section class="tour shine"><header class="head"><span class="kick">Imóveis em vídeo</span><h2>Entre e conheça</h2><i class="rule"></i><p>Toque nas setas ou arraste para visitar cada imóvel. Consulte a disponibilidade.</p></header>
+<div class="stage" role="region" aria-roledescription="carrossel" aria-label="Vídeos de imóveis" tabindex="0"><figure class="slide"><video muted loop playsinline preload="none" poster="img/v1.jpg" data-src="img/v1.mp4" aria-label="Residencial Silmará, lazer e piscina"></video></figure><figure class="slide"><video muted loop playsinline preload="none" poster="img/v2.jpg" data-src="img/v2.mp4" aria-label="Condomínio com área de lazer"></video></figure><figure class="slide"><video muted loop playsinline preload="none" poster="img/v3.jpg" data-src="img/v3.mp4" aria-label="Reserve II, fachada e lazer"></video></figure><figure class="slide"><video muted loop playsinline preload="none" poster="img/v4.jpg" data-src="img/v4.mp4" aria-label="Apartamento em frente à Praça da Paz"></video></figure><figure class="slide"><video muted loop playsinline preload="none" poster="img/v5.jpg" data-src="img/v5.mp4" aria-label="Casa com piscina e área externa"></video></figure><figure class="slide"><video muted loop playsinline preload="none" poster="img/v6.jpg" data-src="img/v6.mp4" aria-label="Localização e imóvel"></video></figure><figure class="slide"><video muted loop playsinline preload="none" poster="img/v7.jpg" data-src="img/v7.mp4" aria-label="Apartamento com varanda"></video></figure><figure class="slide"><video muted loop playsinline preload="none" poster="img/v8.jpg" data-src="img/v8.mp4" aria-label="Apartamento com sala ampla"></video></figure><figure class="slide"><video muted loop playsinline preload="none" poster="img/v9.jpg" data-src="img/v9.mp4" aria-label="Tour pelo imóvel com Bruna"></video></figure></div>
+<div class="ctrl"><button class="nav" id="prev" aria-label="Vídeo anterior"><svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M165.66,202.34a8,8,0,0,1-11.32,11.32l-80-80a8,8,0,0,1,0-11.32l80-80a8,8,0,0,1,11.32,11.32L91.31,128Z"/></svg></button><span class="count" aria-live="polite"></span><button class="nav" id="next" aria-label="Próximo vídeo"><svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M181.66,133.66l-80,80a8,8,0,0,1-11.32-11.32L164.69,128,90.34,53.66a8,8,0,0,1,11.32-11.32l80,80A8,8,0,0,1,181.66,133.66Z"/></svg></button></div>
+</section>
+<section class="wrap"><header class="head"><span class="kick">Clientes satisfeitos</span><h2>Chaves que mudaram histórias</h2><i class="rule"></i></header><div class="grid"><button class="foto" type="button" aria-label="Ampliar foto de cliente 1"><img src="img/c1.jpg" alt="Cliente da Bruna Almeida na conquista do imóvel" width="880" height="1100" loading="lazy"></button><button class="foto" type="button" aria-label="Ampliar foto de cliente 2"><img src="img/c2.jpg" alt="Cliente da Bruna Almeida na conquista do imóvel" width="880" height="1100" loading="lazy"></button><button class="foto" type="button" aria-label="Ampliar foto de cliente 3"><img src="img/c3.jpg" alt="Cliente da Bruna Almeida na conquista do imóvel" width="880" height="1100" loading="lazy"></button><button class="foto" type="button" aria-label="Ampliar foto de cliente 4"><img src="img/c4.jpg" alt="Cliente da Bruna Almeida na conquista do imóvel" width="880" height="1100" loading="lazy"></button><button class="foto" type="button" aria-label="Ampliar foto de cliente 5"><img src="img/c5.jpg" alt="Cliente da Bruna Almeida na conquista do imóvel" width="880" height="1100" loading="lazy"></button><button class="foto" type="button" aria-label="Ampliar foto de cliente 6"><img src="img/c6.jpg" alt="Cliente da Bruna Almeida na conquista do imóvel" width="880" height="1100" loading="lazy"></button><button class="foto" type="button" aria-label="Ampliar foto de cliente 7"><img src="img/c7.jpg" alt="Cliente da Bruna Almeida na conquista do imóvel" width="880" height="1100" loading="lazy"></button><button class="foto" type="button" aria-label="Ampliar foto de cliente 8"><img src="img/c8.jpg" alt="Cliente da Bruna Almeida na conquista do imóvel" width="880" height="1100" loading="lazy"></button><button class="foto" type="button" aria-label="Ampliar foto de cliente 9"><img src="img/c9.jpg" alt="Cliente da Bruna Almeida na conquista do imóvel" width="880" height="1100" loading="lazy"></button></div></section>
+<section class="shine"><div class="wrap"><header class="head"><span class="kick">Como funciona</span><h2>Da simulação às chaves</h2><i class="rule"></i></header><ol class="three"><li class="card"><svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M176,58H80a6,6,0,0,0-6,6v48a6,6,0,0,0,6,6h96a6,6,0,0,0,6-6V64A6,6,0,0,0,176,58Zm-6,48H86V70h84Zm30-80H56A14,14,0,0,0,42,40V216a14,14,0,0,0,14,14H200a14,14,0,0,0,14-14V40A14,14,0,0,0,200,26Zm2,190a2,2,0,0,1-2,2H56a2,2,0,0,1-2-2V40a2,2,0,0,1,2-2H200a2,2,0,0,1,2,2ZM98,148a10,10,0,1,1-10-10A10,10,0,0,1,98,148Zm40,0a10,10,0,1,1-10-10A10,10,0,0,1,138,148Zm40,0a10,10,0,1,1-10-10A10,10,0,0,1,178,148ZM98,188a10,10,0,1,1-10-10A10,10,0,0,1,98,188Zm40,0a10,10,0,1,1-10-10A10,10,0,0,1,138,188Zm40,0a10,10,0,1,1-10-10A10,10,0,0,1,178,188Z"/></svg><h3>Simulação</h3><p>Você conta o que procura e a Bruna inicia a análise do seu perfil.</p></li><li class="card"><svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M240,210H222V131.17l5.76,5.76a6,6,0,0,0,8.48-8.49L137.9,30.09a14,14,0,0,0-19.8,0L19.76,128.44a6,6,0,0,0,8.48,8.49L34,131.17V210H16a6,6,0,0,0,0,12H240a6,6,0,0,0,0-12ZM46,119.17l80.58-80.59a2,2,0,0,1,2.84,0L210,119.17V210H158V152a6,6,0,0,0-6-6H104a6,6,0,0,0-6,6v58H46ZM146,210H110V158h36Z"/></svg><h3>Escolha</h3><p>Você conhece os imóveis que cabem no seu momento.</p></li><li class="card"><svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M215.15,40.85A78,78,0,0,0,86.2,121.31l-56.1,56.1a13.94,13.94,0,0,0-4.1,9.9V216a14,14,0,0,0,14,14H72a6,6,0,0,0,6-6V206H96a6,6,0,0,0,6-6V182h18a6,6,0,0,0,4.24-1.76l10.45-10.44A77.59,77.59,0,0,0,160,174h.1A78,78,0,0,0,215.15,40.85ZM226,98.16c-1.12,35.16-30.67,63.8-65.88,63.84a65.93,65.93,0,0,1-24.51-4.67,6,6,0,0,0-6.64,1.26L117.51,170H96a6,6,0,0,0-6,6v18H72a6,6,0,0,0-6,6v18H40a2,2,0,0,1-2-2V187.31a2,2,0,0,1,.58-1.41l58.83-58.83a6,6,0,0,0,1.26-6.64A65.61,65.61,0,0,1,94,95.92C94,60.71,122.68,31.16,157.83,30A66,66,0,0,1,226,98.16ZM190,76a10,10,0,1,1-10-10A10,10,0,0,1,190,76Z"/></svg><h3>Assinatura</h3><p>Com o crédito aprovado, chega a hora de assinar o contrato.</p></li></ol></div></section>
+<section class="wrap" id="simular"><header class="head"><span class="kick">Simulação</span><h2>Dê o primeiro passo</h2><i class="rule"></i><p>Preencha só o que quiser. A mensagem abre pronta no seu WhatsApp.</p></header><form class="card"><svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M240,210H222V131.17l5.76,5.76a6,6,0,0,0,8.48-8.49L137.9,30.09a14,14,0,0,0-19.8,0L19.76,128.44a6,6,0,0,0,8.48,8.49L34,131.17V210H16a6,6,0,0,0,0,12H240a6,6,0,0,0,0-12ZM46,119.17l80.58-80.59a2,2,0,0,1,2.84,0L210,119.17V210H158V152a6,6,0,0,0-6-6H104a6,6,0,0,0-6,6v58H46ZM146,210H110V158h36Z"/></svg><label><span>Seu nome</span><input name="nome" data-l="Seu nome" placeholder="Como podemos chamar você" autocomplete="given-name"></label><label><span>Bairro ou cidade</span><input name="local" data-l="Bairro ou cidade" placeholder="Onde quer morar" ></label><label><span>Renda familiar mensal</span><input name="renda" data-l="Renda familiar mensal" placeholder="Ex.: R$ 3.000" inputmode="numeric"></label><label><span>Tipo de imóvel</span><select name="tipo" data-l="Tipo de imóvel"><option value="">Prefiro não informar</option><option>Apartamento</option><option>Casa</option><option>Ainda não sei</option></select></label><label><span>Tem FGTS?</span><select name="fgts" data-l="Tem FGTS?"><option value="">Prefiro não informar</option><option>Sim</option><option>Não</option><option>Não sei</option></select></label><label><span>Melhor horário</span><select name="hora" data-l="Melhor horário"><option value="">Prefiro não informar</option><option>Manhã</option><option>Tarde</option><option>Noite</option></select></label><button class="btn gold"><svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M187.58,144.84l-32-16a8,8,0,0,0-8,.5l-14.69,9.8a40.55,40.55,0,0,1-16-16l9.8-14.69a8,8,0,0,0,.5-8l-16-32A8,8,0,0,0,104,64a40,40,0,0,0-40,40,88.1,88.1,0,0,0,88,88,40,40,0,0,0,40-40A8,8,0,0,0,187.58,144.84ZM152,176a72.08,72.08,0,0,1-72-72A24,24,0,0,1,99.29,80.46l11.48,23L101,118a8,8,0,0,0-.73,7.51,56.47,56.47,0,0,0,30.15,30.15A8,8,0,0,0,138,155l14.61-9.74,23,11.48A24,24,0,0,1,152,176ZM128,24A104,104,0,0,0,36.18,176.88L24.83,210.93a16,16,0,0,0,20.24,20.24l34.05-11.35A104,104,0,1,0,128,24Zm0,192a87.87,87.87,0,0,1-44.06-11.81,8,8,0,0,0-6.54-.67L40,216,52.47,178.6a8,8,0,0,0-.66-6.54A88,88,0,1,1,128,216Z"/></svg> Enviar pelo WhatsApp</button><p class="note">Financiamento e condições de entrada sujeitos à análise de crédito.</p></form></section>
+<section class="shine"><div class="wrap"><header class="head"><span class="kick">Atendimento</span><h2>Horários</h2><i class="rule"></i></header><div class="card hours"><svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M128,26A102,102,0,1,0,230,128,102.12,102.12,0,0,0,128,26Zm0,192a90,90,0,1,1,90-90A90.1,90.1,0,0,1,128,218Zm62-90a6,6,0,0,1-6,6H128a6,6,0,0,1-6-6V72a6,6,0,0,1,12,0v50h50A6,6,0,0,1,190,128Z"/></svg><b id="open">Horário de atendimento</b><ul><li><span>Segunda a sexta</span><span>08:00 – 19:30</span></li><li><span>Sábado</span><span>10:00 – 18:00</span></li><li><span>Domingo</span><span>Fechado</span></li></ul></div></div></section>
+</main>
+<footer><p class="sig">Bruna Almeida</p><p>Corretora de Imóveis · CRECI 13038-F · João Pessoa-PB</p><p class="by">Página criada por <a href="https://wa.me/5513996884284" target="_blank" rel="noopener">Logotop Design</a></p></footer>
+<dialog><img alt="Foto de cliente ampliada"><button class="nav" aria-label="Fechar"><svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"/></svg></button></dialog>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+/* carrossel: posição contínua + mola crítica (interrompível, herda a velocidade) */
+const stage=$('.stage'),S=$$('.slide'),V=S.map(s=>s.firstElementChild),N=S.length,mod=a=>(a%N+N)%N;
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let pos=0,target=0,vel=0,raf=0,last=0,cur=-1,seen=true;
+function load(i){const v=V[i];if(!v.src){v.muted=true;v.preload='auto';v.src=v.dataset.src}}
+function sync(){const c=mod(Math.round(target));if(c!==cur){cur=c;$('.count').textContent=(c+1)+' / '+N}
+ [c,mod(c+1),mod(c-1)].forEach(load);
+ V.forEach((v,i)=>{if(i===c&&seen&&!document.hidden)v.play().catch(()=>{});else{v.pause();if(i!==c&&v.currentTime)v.currentTime=0}})}
+function draw(){const w=S[0].offsetWidth;S.forEach((s,i)=>{let d=mod(i-pos);if(d>N/2)d-=N;const a=Math.abs(d),k=Math.min(a,1);
+ s.style.transform=`translateX(${d*w*.8}px) scale(${1-.2*Math.min(a,2)})`;s.style.filter=k>.02?`blur(${4*k}px) brightness(${1-.12*k})`:'none';
+ s.style.zIndex=100-Math.round(a*10);s.style.opacity=a>2?0:1;s.setAttribute('aria-hidden',a>.5)})}
+function tick(t){const dt=Math.min((t-last)/1000,.032);last=t;const w=2*Math.PI/.42;vel+=(w*w*(target-pos)-2*w*vel)*dt;pos+=vel*dt;
+ if(Math.abs(target-pos)<.001&&Math.abs(vel)<.01){pos=target;vel=0;raf=0}else raf=requestAnimationFrame(tick);draw()}
+function go(t){target=t;sync();if(calm){pos=t;draw()}else if(!raf){last=performance.now();raf=requestAnimationFrame(tick)}}
+$('#prev').onclick=()=>go(Math.round(target)-1);$('#next').onclick=()=>go(Math.round(target)+1);
+stage.onkeydown=e=>{if(e.key==='ArrowLeft')go(Math.round(target)-1);if(e.key==='ArrowRight')go(Math.round(target)+1)};
+let drag=null;
+stage.onpointerdown=e=>{cancelAnimationFrame(raf);raf=0;vel=0;drag={x:e.clientX,p:pos,h:[[e.timeStamp,e.clientX]],moved:false};stage.setPointerCapture(e.pointerId)};
+stage.onpointermove=e=>{if(!drag)return;const dx=e.clientX-drag.x;if(Math.abs(dx)>8)drag.moved=true;pos=drag.p-dx/(S[0].offsetWidth*.8);drag.h.push([e.timeStamp,e.clientX]);if(drag.h.length>4)drag.h.shift();draw()};
+stage.onpointerup=stage.onpointercancel=e=>{if(!drag)return;const [t0,x0]=drag.h[0],w=S[0].offsetWidth*.8;let v=-(e.clientX-x0)/Math.max(e.timeStamp-t0,16)*1000/w;
+ if(!drag.moved){v=0;const r=S[0].parentNode.getBoundingClientRect(),off=e.clientX-(r.left+r.width/2);if(e.type==='pointerup'&&Math.abs(off)>w/1.6)pos+=Math.sign(off)}
+ drag=null;vel=v;go(Math.round(pos+Math.max(-1,Math.min(1,v*.18))))};
+new IntersectionObserver(([e])=>{seen=e.isIntersecting;sync()},{rootMargin:'700px 0px'}).observe(stage);
+document.addEventListener('visibilitychange',sync);addEventListener('resize',draw);
+addEventListener('pointerdown',()=>{if(V[cur].paused&&seen)V[cur].play().catch(()=>{})},{passive:true});
+sync();draw();
+/* fotos */
+const dl=$('dialog');$$('.foto').forEach(b=>b.onclick=()=>{dl.querySelector('img').src=b.firstElementChild.src;dl.showModal()});
+dl.onclick=e=>{if(e.target.tagName!=='IMG')dl.close()};
+/* formulário: nada é obrigatório */
+$('form').onsubmit=e=>{e.preventDefault();const l=[...e.target.querySelectorAll('[name]')].filter(f=>f.value.trim()).map(f=>`• ${f.dataset.l}: ${f.value.trim()}`);
+ const msg='Olá, Bruna, vim pela sua linkpage e gostaria de tratar sobre um imóvel.'+(l.length?'\n\n'+l.join('\n'):'');
+ const u='https://wa.me/5583986757273?text='+encodeURIComponent(msg);if(!window.open(u,'_blank'))location.href=u};
+/* aberto agora (horário de João Pessoa) */
+const d=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Fortaleza'})),m=d.getHours()*60+d.getMinutes(),day=d.getDay();
+const on=day>0&&(day<6?m>=480&&m<1170:m>=600&&m<1080);$('#open').textContent=on?'● Aberto agora':'Fechado agora';$('#open').style.color=on?'#2f6b3a':'#8a3b2b';
+/* transições de entrada: textos, mídias e blocos */
+if('IntersectionObserver' in window){
+const R=$$('.hero>*:not(.cta),.cta>*,.link,.head>*,.stage,.ctrl,.foto,.three li,.faq details,form,form>*,.hours,.hours>*:not(ul),.hours li,footer>*');
+const io=new IntersectionObserver(es=>{let n=0;es.forEach(e=>{if(!e.isIntersecting)return;const t=e.target;t.style.setProperty('--d',Math.min(n++*.09,.6)+'s');t.classList.add('in');io.unobserve(t);
+ t.addEventListener('animationend',function end(a){if(a.target!==t)return;t.classList.remove('rv','in','media');t.removeEventListener('animationend',end)})})},{threshold:.08});
+R.forEach(t=>{t.classList.add('rv');if(t.matches('.arch,.stage,.foto'))t.classList.add('media');io.observe(t)})}
+</script></body></html>
